@@ -7,7 +7,8 @@ Live: https://lenkasacademy-pixel.github.io/o2-reports/
 A single self-contained `index.html`. Figures are baked into the `CAMPS` and
 `DAILY` arrays near the bottom of the file — nothing calls the network.
 
-**Scope: September 2026 only** (from 4 Sep, the first day with delivery).
+**Scope: September 2026 only** (1–30 Sep; delivery ran 4–30). The month is **complete** —
+there is no live part-day left in it. The account itself has been dark since 24 Oct.
 
 ## What it shows
 
@@ -17,78 +18,86 @@ A single self-contained `index.html`. Figures are baked into the `CAMPS` and
   calls over 20s (dashed line).
 - A day-by-day matrix of **which campaign each call came from**.
 - Per-campaign totals including cost per 20-second call.
-- A **Yesterday** card (the last complete day) with that day's billed amount,
-  calls, 20s calls and cost per call, broken out by campaign.
+- A last-day card with that day's billed amount, calls, 20s calls and cost per call,
+  broken out by campaign. It is headed **Yesterday** while a live part-day is in the
+  data and **Final day** once the month has closed, which is what it shows now.
 
 ## Snapshot
 
-Frozen **29 Sep 2026, 11:10 am IST**, covering 4–28 Sep (the 29th is a part-day
-and is excluded from every headline).
-Ad spend ₹28,994.36 + 18% GST ₹5,218.98 = **₹34,213.34 billed**.
-399 calls placed · 100 lasted 20s · 46 lasted 60s. ₹51.08 per call placed and
-**₹203.83 per call that actually held 20 seconds**.
+Frozen **13 Dec 2026, 8:00 am IST**. **September is now complete (1–30)**, every day on
+the page is settled, and nothing is held back as a part-day — so `SNAP_DAY` is empty
+and the old "Yesterday" card now reads **Final day · 30 Sep**.
+Ad spend ₹31,099.61 + 18% GST ₹5,597.93 = **₹36,697.54 billed**.
+437 calls placed · 105 lasted 20s · 47 lasted 60s. ₹51.46 per call placed and
+**₹214.17 per call that actually held 20 seconds**.
 
-**28 September was an ordinary day, and the account is down to two campaigns.**
-₹1,558.97 for 32 calls at **₹48.72**, 8 of them over twenty seconds. Both
-headline rates edged down again: cost per call ₹51.28 → ₹51.08, the 20-second
-call ₹204.56 → ₹203.83.
+**The two days that closed the month.** 29 Sep settled at ₹1,056.20 for 20 calls
+(₹52.81 each, 3 over 20s) — it was a ₹71.22 part-day with 3 calls when last published,
+which is exactly why part-days are excluded. 30 Sep took ₹1,044.52 for 18 calls
+(₹58.03 each, 2 over 20s). Only Pain Management and Lipoma were still running.
 
-| 28 Sep | spend | calls | each | 20s |
-|---|---|---|---|---|
-| Pain Management | ₹694.21 | 11 | ₹63.11 | 4 |
-| Autism | ₹494.70 | 12 | ₹41.23 | 3 |
-| Lipoma | ₹370.06 | 9 | ₹41.12 | 1 |
-| Endoscopy | — | — | — | — |
+**The account has been dark since 24 October.** That is outside this report's scope,
+but it is the first thing to say if the client asks why nothing has moved. 1–24 Oct
+spent ₹18,476.76 across 21 delivering days and Meta has billed nothing since. Only
+two campaigns ever ran in that window, and both were dearer per call than in September:
 
-**Autism came back as expected, cheaply — and is now paused.** On the 26th it was
-the dearest line (₹87.50 a call); on the 28th it bought 12 calls at ₹41.23, level
-with Lipoma. It has spent nothing on the 29th and Meta now reports it PAUSED.
+| 1 Oct – 13 Dec | spend | calls | cost per call |
+|---|---|---|---|
+| Pain Management (reads ACTIVE) | ₹14,020.41 | 162 | **₹86.55** |
+| Lipoma Removal (PAUSED) | ₹4,456.35 | 111 | ₹40.15 |
 
-**Endoscopy is paused.** It spent nothing on the 28th and its status is PAUSED.
-It closes at ₹3,460.95 for 66 calls (₹52.44 each) but only 12 held twenty seconds,
-**₹288.41 per real conversation** — the dearest of the call campaigns bar the
-one-day Kukatpally test. Its daily rate read ₹45.41 → ₹55.51 → ₹57.29 → ₹60.82 →
-₹41.58 over its last five days: noise, not a trend.
+Pain Management is the only campaign still ACTIVE at Meta, and it has not delivered
+since 24 Oct. **October is deliberately not on the page** — the report is September
+only and has no month tab bar. Adding October is a scope decision for a human, not
+something a refresh should do silently.
 
-**Only Pain Management and Lipoma are live now.** Pain Management was the dearest
-line on both the 27th (₹62.59) and the 28th (₹63.11), but it has the highest
-share of calls that last: 60 of its 208 (29%) held twenty seconds, ₹194.05 each.
+## Where September finished
 
-**Lipoma is still the cheapest line per call placed, seven days running** — on the
-28th by eleven paise over Autism, and that was its second-dearest day. Over the
-settled days it has taken ₹2,646.47 for **78 calls at ₹33.93**, against ₹55.25
-for everything else.
+| Campaign | Status | Spend | Calls | Each | 20s+ | Per 20s | 60s+ |
+|---|---|---|---|---|---|---|---|
+| Pain Management | ACTIVE | ₹12,900.47 | 222 | ₹58.11 | 61 | ₹211.48 | 32 |
+| Lipoma Removal | PAUSED | ₹3,493.24 | 102 | **₹34.25** | 21 | **₹166.34** | 6 |
+| Endoscopy · 6 km | PAUSED | ₹3,460.95 | 66 | ₹52.44 | 12 | ₹288.41 | 4 |
+| Autism | PAUSED | ₹2,131.13 | 42 | ₹50.74 | 10 | ₹213.11 | 4 |
+| Kukatpally · Clean v2 | PAUSED | ₹502.22 | 5 | ₹100.44 | 1 | ₹502.22 | 1 |
+| **Call campaigns** | | **₹22,488.01** | **437** | **₹51.46** | **105** | **₹214.17** | **47** |
+| NRI Elder Care (web) | PAUSED | ₹2,686.81 | — | — | — | — | — |
+| NRI + Bengaluru (WhatsApp) | PAUSED | ₹5,924.79 | — | — | — | — | — |
 
-**Small revisions this refresh.** Meta settled 27 Sep up by ₹4.51 (Endoscopy
-+₹1.72, Pain +₹0.89, Lipoma +₹1.90); no call counts moved. The 29th so far is
-₹71.22 for 3 calls.
+**Lipoma finished the cheapest line in the month, and by a wide margin** — ₹34.25 a
+call against ₹56.70 for everything else, and the cheapest 20-second call too
+(₹166.34). It ran only nine days, 22–30 Sep. Keep both rows in front of the client:
+including Lipoma the account sits at ₹51.46 a call, excluding it ₹56.70 (84 calls over
+20s, ₹226.13 each). Per-call figures cover **call campaigns only**: NRI Elder Care
+drives website traffic and the NRI + Bengaluru campaign optimised for WhatsApp
+conversations, so both sit outside every per-call figure.
 
-**WhatsApp stays paused** at ₹5,924.79 for **27 conversations**, ₹219.44 each.
-Meta also reports how far each went: 27 first replies, 13 conversations past one
-message, 5 past three, 3 past five — and every one of the deep ones is the Gulf
-ad set. Bengaluru buys a conversation for ₹160.80 against Gulf's ₹273.88. None of
-that is on the page yet; the `DAILY` row format has no field for messaging depth.
+**What moved since the 4–28 Sep cut.** Cost per call ₹51.08 → ₹51.46; cost per
+20-second call ₹203.83 → ₹214.17. The two closing days added ₹2,100.72 of call spend
+but only 5 more calls that held 20 seconds, which is the whole of that rise. Meta also
+revised 28 Sep up by ₹4.53 after publication (Autism +₹0.74, Pain +₹0.77, Lipoma
++₹3.02); no call counts moved. Across every refresh recorded here the per-call rate
+has stayed inside ₹49–₹53 — read it as flat.
 
-**Read the headline carefully — the whole improvement is the new campaign:**
+**The minute-long call closed at ₹478.47** (47 of them), against ₹203.83 → ₹214.17 for
+the 20-second one. Pain Management holds callers best in absolute terms (32 of the 47),
+Endoscopy worst (₹865.24 each).
 
-| | 4–22 | 4–23 | 4–24 | 4–26 | 4–27 | 4–28 |
-|---|---|---|---|---|---|---|
-| Cost per call placed | ₹50.37 | ₹51.03 | ₹49.39 | ₹52.12 | ₹51.28 | **₹51.08** |
-| …excluding Lipoma | ₹51.55 | ₹53.24 | ₹52.64 | ₹56.01 | ₹55.52 | **₹55.25** |
-| Cost per 20-second call | ₹186.55 | ₹184.36 | ₹181.34 | ₹209.78 | ₹204.56 | **₹203.83** |
-| …excluding Lipoma | ₹187.72 | ₹191.08 | ₹194.87 | ₹226.53 | ₹217.69 | **₹213.69** |
-
-Both rates fell for a second refresh but neither is back to where it was on
-the 24th. Across every refresh recorded here the per-call rate has stayed inside ₹49–₹53;
-read it as flat.
-Lipoma is still holding the average down on its own; excluding it the account
-sits at ₹55.25 a call. Keep both rows in front of the client. Per-call figures cover **call campaigns only**:
-NRI Elder Care drives website traffic and the NRI + Bengaluru campaign optimised
-for WhatsApp conversations, so both sit outside every per-call figure.
+**Endoscopy closed** at ₹3,460.95 for 66 calls (₹52.44 each) but only 12 held twenty
+seconds, **₹288.41 per real conversation** — the dearest of the call campaigns bar the
+one-day Kukatpally test. **Autism closed** at ₹2,131.13 for 42 calls (₹50.74), its last
+day the 28th at ₹41.29.
 
 **18 September was a near-total stop** — the whole account spent ₹6.43 that day,
-122 impressions, both campaigns still ACTIVE. Kept here because nobody has
-explained it yet; delivery has been normal since.
+122 impressions, both campaigns still ACTIVE. Kept here because nobody ever explained
+it; delivery was normal from the 19th to the end of the month.
+
+**WhatsApp closed unchanged** at ₹5,924.79 for **27 conversations**, ₹219.44 each —
+identical to the last cut, so nothing has been re-attributed. Meta still reports 29
+total messaging connections, 27 first replies, 13 conversations past one message and
+5 past three; it no longer returns a `messaging_user_depth_5_message_send` key, so the
+earlier "3 past five" figure can no longer be reproduced and has been dropped. None of
+this is on the page — the `DAILY` row format has no field for messaging depth.
 
 ## GST and dates
 
@@ -96,9 +105,17 @@ explained it yet; delivery has been normal since.
 is GST-inclusive; **every per-call cost is ex-GST**, so it reconciles against Ads
 Manager, and each one is labelled that way on the page.
 
-`SNAP_DAY` is the last day present in the data (a part-day) and `YDAY` the last
-complete day, which is what the Yesterday card reads. Both are plain constants —
-move them together on every refresh, or the card will silently show a stale day.
+`SNAP_DAY` is the live part-day and `YDAY` the last complete day, which is what the
+last-day card reads. Both are plain constants — move them together on every refresh,
+or the card will silently show a stale day.
+
+**September is closed, so `SNAP_DAY` is now `""`** and `YDAY` is `2026-09-30`. An empty
+`SNAP_DAY` means no row is held out of the totals and the card is headed *Final day*
+rather than *Yesterday*; the page decides that itself from `snapLive`, which checks
+whether `SNAP_DAY` is non-empty **and** present in `DAILY`. If this report is ever
+extended into a running month, put the part-day's date back in `SNAP_DAY` and the
+part-day behaviour returns on its own. Never point `SNAP_DAY` at a settled day — that
+would drop a real day out of every headline.
 
 ## Refreshing
 
@@ -130,7 +147,8 @@ Pull with Meta MCP `ads_get_ad_entities`, `level: "campaign"`, `time_increment: 
 - `LIVE` is a `Set` of campaign indexes still ACTIVE at Meta, not a single index.
   It became a set on 23 Sep when Lipoma started and WhatsApp was paused. Keep it
   in step with the statuses or the "live" tag lies.
-- Update the snapshot date in `index.html` (title comment, masthead stamp, footer)
+- Update the snapshot date in `index.html` (title comment, masthead stamp, footer,
+  data-block comment)
   and here.
 - The `msg` campaign has **no column for messaging conversations** — `DAILY`'s
   `placed` is phone calls only, and the page renders msg rows as "no calls —
